@@ -8,8 +8,8 @@ public class tugas2 {
 
         System.out.print("Masukkan jumlah Politeknik yang mendaftar: ");
         int jumlahPoltek = sc.nextInt();
-        sc.nextLine(); // membersihkan buffer
-
+        sc.nextLine(); 
+        
         for (int i = 1; i <= jumlahPoltek; i++) {
             System.out.println("\nPoliteknik ke-" + i);
             for (String cab : cabor) {
